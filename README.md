@@ -1,0 +1,1 @@
+Reads a crontab snapshot path from argv, compares it against the live schedule, and prints a minimal ASCII bar chart of added and removed jobs while honoring NO_COLOR.
