@@ -1,0 +1,6 @@
+# cron-diff-bar (bart-p-peters): Minimal dependencies, kept intentionally small.
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
